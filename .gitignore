@@ -1,0 +1,14 @@
+# Machine-specific runtime state — regenerated on each machine
+state.json
+queue.json
+
+# Kill switch is local
+.PAUSE
+
+# Node deps (reuse reddit-feedback's via npm link or install in reddit-feedback dir)
+node_modules/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.swp
